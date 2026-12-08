@@ -105,3 +105,15 @@ g++ filename.cpp
 
 ---
 
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/kritiray41/DSA/tree/master/2256-minimum-average-difference) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/kritiray41/DSA/tree/master/2256-minimum-average-difference) |
+<!---LeetCode Topics End-->
