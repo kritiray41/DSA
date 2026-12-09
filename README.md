@@ -112,8 +112,21 @@ g++ filename.cpp
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/kritiray41/DSA/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/kritiray41/DSA/tree/master/2301-match-substring-after-replacement) |
 ## Prefix Sum
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/kritiray41/DSA/tree/master/2256-minimum-average-difference) |
+## Hash Table
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/kritiray41/DSA/tree/master/2301-match-substring-after-replacement) |
+## String
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/kritiray41/DSA/tree/master/2301-match-substring-after-replacement) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/kritiray41/DSA/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
