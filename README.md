@@ -112,6 +112,7 @@ g++ filename.cpp
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/kritiray41/DSA/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/kritiray41/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/kritiray41/DSA/tree/master/2301-match-substring-after-replacement) |
 ## Prefix Sum
 |  |
@@ -120,6 +121,7 @@ g++ filename.cpp
 ## Hash Table
 |  |
 | ------- |
+| [2295-replace-elements-in-an-array](https://github.com/kritiray41/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/kritiray41/DSA/tree/master/2301-match-substring-after-replacement) |
 ## String
 |  |
@@ -129,4 +131,8 @@ g++ filename.cpp
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/kritiray41/DSA/tree/master/2301-match-substring-after-replacement) |
+## Simulation
+|  |
+| ------- |
+| [2295-replace-elements-in-an-array](https://github.com/kritiray41/DSA/tree/master/2295-replace-elements-in-an-array) |
 <!---LeetCode Topics End-->
