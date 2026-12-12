@@ -114,6 +114,7 @@ g++ filename.cpp
 | [2256-minimum-average-difference](https://github.com/kritiray41/DSA/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/kritiray41/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/kritiray41/DSA/tree/master/2301-match-substring-after-replacement) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/kritiray41/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -140,4 +141,16 @@ g++ filename.cpp
 |  |
 | ------- |
 | [3983-subsequence-after-one-replacement](https://github.com/kritiray41/DSA/tree/master/3983-subsequence-after-one-replacement) |
+## Math
+|  |
+| ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/kritiray41/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Greedy
+|  |
+| ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/kritiray41/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Sorting
+|  |
+| ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/kritiray41/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 <!---LeetCode Topics End-->
