@@ -127,6 +127,7 @@ g++ filename.cpp
 ## String
 |  |
 | ------- |
+| [1844-replace-all-digits-with-characters](https://github.com/kritiray41/DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [2301-match-substring-after-replacement](https://github.com/kritiray41/DSA/tree/master/2301-match-substring-after-replacement) |
 | [3983-subsequence-after-one-replacement](https://github.com/kritiray41/DSA/tree/master/3983-subsequence-after-one-replacement) |
 ## String Matching
