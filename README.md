@@ -111,6 +111,7 @@ g++ filename.cpp
 ## Array
 |  |
 | ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/kritiray41/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2256-minimum-average-difference](https://github.com/kritiray41/DSA/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/kritiray41/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/kritiray41/DSA/tree/master/2301-match-substring-after-replacement) |
@@ -160,5 +161,10 @@ g++ filename.cpp
 ## Dynamic Programming
 |  |
 | ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/kritiray41/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/kritiray41/DSA/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
+## Matrix
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/kritiray41/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
