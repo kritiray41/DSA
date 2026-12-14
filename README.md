@@ -129,6 +129,7 @@ g++ filename.cpp
 | ------- |
 | [1844-replace-all-digits-with-characters](https://github.com/kritiray41/DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [2301-match-substring-after-replacement](https://github.com/kritiray41/DSA/tree/master/2301-match-substring-after-replacement) |
+| [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/kritiray41/DSA/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3983-subsequence-after-one-replacement](https://github.com/kritiray41/DSA/tree/master/3983-subsequence-after-one-replacement) |
 ## String Matching
 |  |
@@ -141,6 +142,7 @@ g++ filename.cpp
 ## Two Pointers
 |  |
 | ------- |
+| [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/kritiray41/DSA/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3983-subsequence-after-one-replacement](https://github.com/kritiray41/DSA/tree/master/3983-subsequence-after-one-replacement) |
 ## Math
 |  |
@@ -149,9 +151,14 @@ g++ filename.cpp
 ## Greedy
 |  |
 | ------- |
+| [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/kritiray41/DSA/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/kritiray41/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Sorting
 |  |
 | ------- |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/kritiray41/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Dynamic Programming
+|  |
+| ------- |
+| [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/kritiray41/DSA/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 <!---LeetCode Topics End-->
