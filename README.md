@@ -111,6 +111,7 @@ g++ filename.cpp
 ## Array
 |  |
 | ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/kritiray41/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/kritiray41/DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/kritiray41/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2256-minimum-average-difference](https://github.com/kritiray41/DSA/tree/master/2256-minimum-average-difference) |
@@ -134,6 +135,7 @@ g++ filename.cpp
 |  |
 | ------- |
 | [1844-replace-all-digits-with-characters](https://github.com/kritiray41/DSA/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/kritiray41/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2301-match-substring-after-replacement](https://github.com/kritiray41/DSA/tree/master/2301-match-substring-after-replacement) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/kritiray41/DSA/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3983-subsequence-after-one-replacement](https://github.com/kritiray41/DSA/tree/master/3983-subsequence-after-one-replacement) |
@@ -148,6 +150,7 @@ g++ filename.cpp
 ## Two Pointers
 |  |
 | ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/kritiray41/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/kritiray41/DSA/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3983-subsequence-after-one-replacement](https://github.com/kritiray41/DSA/tree/master/3983-subsequence-after-one-replacement) |
 ## Math
