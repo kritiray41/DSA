@@ -111,6 +111,7 @@ g++ filename.cpp
 ## Array
 |  |
 | ------- |
+| [0907-sum-of-subarray-minimums](https://github.com/kritiray41/DSA/tree/master/0907-sum-of-subarray-minimums) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/kritiray41/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/kritiray41/DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/kritiray41/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -170,6 +171,7 @@ g++ filename.cpp
 ## Dynamic Programming
 |  |
 | ------- |
+| [0907-sum-of-subarray-minimums](https://github.com/kritiray41/DSA/tree/master/0907-sum-of-subarray-minimums) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/kritiray41/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/kritiray41/DSA/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/kritiray41/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
@@ -198,9 +200,11 @@ g++ filename.cpp
 ## Stack
 |  |
 | ------- |
+| [0907-sum-of-subarray-minimums](https://github.com/kritiray41/DSA/tree/master/0907-sum-of-subarray-minimums) |
 | [2104-sum-of-subarray-ranges](https://github.com/kritiray41/DSA/tree/master/2104-sum-of-subarray-ranges) |
 ## Monotonic Stack
 |  |
 | ------- |
+| [0907-sum-of-subarray-minimums](https://github.com/kritiray41/DSA/tree/master/0907-sum-of-subarray-minimums) |
 | [2104-sum-of-subarray-ranges](https://github.com/kritiray41/DSA/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
