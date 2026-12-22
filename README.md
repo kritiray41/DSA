@@ -133,6 +133,7 @@ g++ filename.cpp
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/kritiray41/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/kritiray41/DSA/tree/master/2301-match-substring-after-replacement) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kritiray41/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String
 |  |
 | ------- |
@@ -141,6 +142,7 @@ g++ filename.cpp
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/kritiray41/DSA/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2301-match-substring-after-replacement](https://github.com/kritiray41/DSA/tree/master/2301-match-substring-after-replacement) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/kritiray41/DSA/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kritiray41/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/kritiray41/DSA/tree/master/3983-subsequence-after-one-replacement) |
 ## String Matching
 |  |
@@ -164,10 +166,12 @@ g++ filename.cpp
 |  |
 | ------- |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/kritiray41/DSA/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kritiray41/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/kritiray41/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Sorting
 |  |
 | ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kritiray41/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/kritiray41/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Dynamic Programming
 |  |
@@ -209,4 +213,8 @@ g++ filename.cpp
 | ------- |
 | [0907-sum-of-subarray-minimums](https://github.com/kritiray41/DSA/tree/master/0907-sum-of-subarray-minimums) |
 | [2104-sum-of-subarray-ranges](https://github.com/kritiray41/DSA/tree/master/2104-sum-of-subarray-ranges) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kritiray41/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
