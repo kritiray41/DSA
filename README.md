@@ -163,6 +163,7 @@ g++ filename.cpp
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/kritiray41/DSA/tree/master/0319-bulb-switcher) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/kritiray41/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Greedy
 |  |
@@ -220,4 +221,8 @@ g++ filename.cpp
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kritiray41/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/kritiray41/DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
